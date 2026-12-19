@@ -1,0 +1,1 @@
+Place the trained `fake_news_pipeline.joblib` exported from the Colab notebook in this folder. The model file is not included because it must be trained on your selected dataset.\n
